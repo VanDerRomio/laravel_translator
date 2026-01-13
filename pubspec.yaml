@@ -1,0 +1,17 @@
+name: laravel_translator
+description: Laravel-style translation system for Flutter. Simple, fast, and familiar syntax with tr() function and :param placeholders.
+version: 1.0.0
+homepage: https://github.com/user/laravel_translator
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
