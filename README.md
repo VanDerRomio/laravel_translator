@@ -19,7 +19,7 @@ Laravel-style translation system for Flutter. Simple, fast, and familiar syntax 
 dependencies:
   laravel_translator:
     git:
-      url: https://github.com/your-username/laravel_translator.git
+      url: https://github.com/VanDerRomio/laravel_translator.git
       ref: main
 ```
 
